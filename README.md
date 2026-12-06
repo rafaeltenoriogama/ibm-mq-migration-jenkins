@@ -32,7 +32,7 @@ Recreate an **IBM MQ queue manager's object definitions** in another container a
 
 The playbook covers queues (`queue`), channels (`channel`), topics (`topic`), subscriptions (`sub`), listeners (`listener`), and authentication information objects (`authinfo`). Queued messages and channel authentication rules (`CHLAUTH`) are outside the automated migration's scope.
 
-![IBM MQ Console showing the objects managed by the QM1 queue manager](https://developer.ibm.com/developer/default/tutorials/mq-setting-up-using-ibm-mq-console/images/queue-manager-2026.png)
+![IBM MQ Console showing the objects managed by the QM1 queue manager](./resources/ibm_mq_console.png)
 
 *Example queue manager view from the official [IBM MQ Console tutorial](https://developer.ibm.com/learningpaths/ibm-mq-badge/setup-use-ibm-mq-console/).*
 
